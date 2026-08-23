@@ -34,3 +34,5 @@ Search employees by:
 
 \- Employee ID
 
+Employee status: Active
+
